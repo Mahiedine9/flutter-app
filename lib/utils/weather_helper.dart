@@ -103,4 +103,25 @@ class WeatherHelpers {
         return Colors.grey;
     }
   }
+
+  static String getDayOfWeek(int weekday) {
+    switch (weekday) {
+      case 1:
+        return "Lun";
+      case 2:
+        return "Mar";
+      case 3:
+        return "Mer";
+      case 4:
+        return "Jeu";
+      case 5:
+        return "Ven";
+      case 6:
+        return "Sam";
+      case 7:
+        return "Dim";
+      default:
+        return "";
+    }
+  }
 }
